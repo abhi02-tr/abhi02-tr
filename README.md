@@ -13,7 +13,7 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=abhi02-tr&label=Profile%20Views&color=0284c7&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Experience-4%2B%20Years-blue?style=flat-square" alt="Experience" />
+  <img src="https://img.shields.io/badge/Experience-3%2B%20Years-blue?style=flat-square" alt="Experience" />
   <img src="https://img.shields.io/badge/Focus-Backend%20%26%20Cloud-emerald?style=flat-square&color=10b981" alt="Focus" />
   <img src="https://img.shields.io/badge/Location-Surat%2C%20India-orange?style=flat-square" alt="Location" />
 </p>
@@ -24,7 +24,7 @@
 
 ## 📌 About Me
 
-I am a **Backend-focused Software Engineer** with **4+ years of professional experience** designing and scaling robust backend architectures, distributed microservices, and enterprise-grade third-party integrations.
+I am a **Backend-focused Software Engineer** with **3+ years of professional experience** designing and scaling robust backend architectures, distributed microservices, and enterprise-grade third-party integrations.
 
 - 💼 **Current Role:** Software Engineer at **Occubit Solutions** (Surat, India)
 - ⚙️ **Core Focus:** High-performance RESTful APIs, database modeling & query optimization, resilient event-driven architectures.
